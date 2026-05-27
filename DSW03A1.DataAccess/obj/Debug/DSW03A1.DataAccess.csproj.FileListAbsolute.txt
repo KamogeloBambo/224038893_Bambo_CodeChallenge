@@ -1,6 +1,0 @@
-C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.DataAccess\bin\Debug\DSW03A1.DataAccess.dll
-C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.DataAccess\bin\Debug\DSW03A1.DataAccess.pdb
-C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.csproj.AssemblyReference.cache
-C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.csproj.CoreCompileInputs.cache
-C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.dll
-C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.DataAccess\obj\Debug\DSW03A1.DataAccess.pdb
