@@ -1,0 +1,9 @@
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.dll
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.BusinessLogic.pdb
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.dll
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\bin\Debug\DSW03A1.DataAccess.pdb
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\obj\Debug\DSW03A1..BCCDC20F.Up2Date
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.dll
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.BusinessLogic\obj\Debug\DSW03A1.BusinessLogic.pdb

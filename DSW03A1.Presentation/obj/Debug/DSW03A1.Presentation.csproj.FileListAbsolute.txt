@@ -1,0 +1,14 @@
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.exe.config
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.exe
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.Presentation.pdb
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.BusinessLogic.dll
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.DataAccess.dll
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.BusinessLogic.pdb
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\bin\Debug\DSW03A1.DataAccess.pdb
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.AssemblyReference.cache
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.Properties.Resources.resources
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.GenerateResource.cache
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1..88191704.Up2Date
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.exe
+C:\Users\kbamb\source\repos\224038893_Bambo_CodeChallenge\DSW03A1.Presentation\obj\Debug\DSW03A1.Presentation.pdb

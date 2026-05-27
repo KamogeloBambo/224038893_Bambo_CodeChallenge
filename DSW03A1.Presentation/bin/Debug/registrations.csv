@@ -1,0 +1,16 @@
+RegistrationId,WorkshopId,ClientName,ClientEmail,Status
+R001,W001,John Smith,john@email.com,Active
+R002,W001,Mary Dlamini,mary@email.com,Active
+R003,W002,Ahmed Patel,ahmed@email.com,Active
+R004,W003,Lerato Nkosi,lerato@email.com,Active
+R007,W004,Naledi Mokoena,naledi@email.com,Cancelled
+R008,W999,Unknown Client,unknown@email.com,Active
+R009,W004,Thabo Ndlovu,thabo@email.com,Active
+RABC,W008,Invalid Registration,invalidreg@email.com,Active
+R010,W008,Amina Rahman,amina@email.com,Active
+R012,W010,Sarah Khan,sarah@email.com,Active
+R013,W012,David Naidoo,david@email.com,Active
+R015,W015,Linda Pillay,linda@email.com,Cancelled
+R016,W018,Kgosi Mokoena,kgosi@email.com,Active
+R018,W010,Farah Osman,farah@email.com,Active
+R019,W001,Johndoe,doe@email.com,Active

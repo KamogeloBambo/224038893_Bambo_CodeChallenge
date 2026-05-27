@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46F323E4-E96D-426B-A9D4-1FB66813B950}|DSW03A1.Presentation.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.presentation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46F323E4-E96D-426B-A9D4-1FB66813B950}|DSW03A1.Presentation.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DDE2DC-91BA-43F6-A62C-6389267594A1}|..\\DSW03A1.DataAccess\\DSW03A1.DataAccess.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.dataaccess\\workshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DDE2DC-91BA-43F6-A62C-6389267594A1}|..\\DSW03A1.DataAccess\\DSW03A1.DataAccess.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.dataaccess\\registrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DDE2DC-91BA-43F6-A62C-6389267594A1}|..\\DSW03A1.DataAccess\\DSW03A1.DataAccess.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.dataaccess\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3040D128-2F80-438E-B4F3-66123557B0E8}|..\\DSW03A1.BusinessLogic\\DSW03A1.BusinessLogic.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.businesslogic\\workshopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F323E4-E96D-426B-A9D4-1FB66813B950}|DSW03A1.Presentation.csproj|C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{46F323E4-E96D-426B-A9D4-1FB66813B950}|DSW03A1.Presentation.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3040D128-2F80-438E-B4F3-66123557B0E8}|..\\DSW03A1.BusinessLogic\\DSW03A1.BusinessLogic.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.businesslogic\\businesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DDE2DC-91BA-43F6-A62C-6389267594A1}|..\\DSW03A1.DataAccess\\DSW03A1.DataAccess.csproj|c:\\users\\kbamb\\source\\repos\\224038893_bambo_codechallenge\\dsw03a1.dataaccess\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\PresentationLayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PresentationLayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Workshop.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\Workshop.cs",
+              "RelativeDocumentMoniker": "..\\DSW03A1.DataAccess\\Workshop.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\Workshop.cs",
+              "RelativeToolTip": "..\\DSW03A1.DataAccess\\Workshop.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:14:04.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\Registration.cs",
+              "RelativeDocumentMoniker": "..\\DSW03A1.DataAccess\\Registration.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\Registration.cs",
+              "RelativeToolTip": "..\\DSW03A1.DataAccess\\Registration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:13:56.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAYwFUAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:48:57.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkshopService.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.BusinessLogic\\WorkshopService.cs",
+              "RelativeDocumentMoniker": "..\\DSW03A1.BusinessLogic\\WorkshopService.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.BusinessLogic\\WorkshopService.cs",
+              "RelativeToolTip": "..\\DSW03A1.BusinessLogic\\WorkshopService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:00:40.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\RegistrationRepository.cs",
+              "RelativeDocumentMoniker": "..\\DSW03A1.DataAccess\\RegistrationRepository.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\RegistrationRepository.cs",
+              "RelativeToolTip": "..\\DSW03A1.DataAccess\\RegistrationRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:33:53.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:25:44.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BusinessLogicLayer.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.BusinessLogic\\BusinessLogicLayer.cs",
+              "RelativeDocumentMoniker": "..\\DSW03A1.BusinessLogic\\BusinessLogicLayer.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.BusinessLogic\\BusinessLogicLayer.cs",
+              "RelativeToolTip": "..\\DSW03A1.BusinessLogic\\BusinessLogicLayer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:26:18.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\DataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\DSW03A1.DataAccess\\DataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.DataAccess\\DataAccessLayer.cs",
+              "RelativeToolTip": "..\\DSW03A1.DataAccess\\DataAccessLayer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:04:00.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PresentationLayer.cs",
+              "DocumentMoniker": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\PresentationLayer.cs",
+              "RelativeDocumentMoniker": "PresentationLayer.cs",
+              "ToolTip": "C:\\Users\\kbamb\\source\\repos\\224038893_Bambo_CodeChallenge\\DSW03A1.Presentation\\PresentationLayer.cs",
+              "RelativeToolTip": "PresentationLayer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:27:27.712Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

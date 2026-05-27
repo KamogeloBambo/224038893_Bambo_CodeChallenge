@@ -1,0 +1,21 @@
+﻿workshopId,title,category,capacity,status
+W001,Introduction to Excel,Digital Skills,3,Open
+W002,Business Communication,Professional Skills,2,Open
+INVALID LINE HERE
+W003,Cybersecurity Basics,IT Skills,2,Closed
+W004,Project Management Basics,Professional Skills,4,Open
+W005,Data Analysis with Excel,Digital Skills,,Open
+W006,Cloud Computing Basics,IT Skills,3,Cancelled
+W007,,Digital Skills,2,Open
+W008,AI for Beginners,IT Skills,3,Open
+W009,Time Management,Professional Skills,5,Open
+WABC,Invalid ID Workshop,IT Skills,2,Open
+W010,Advanced Excel,Digital Skills,4,Open
+W011,Customer Service Basics,Professional Skills,three,Open
+W012,Introduction to Python,IT Skills,3,Open
+W013,Report Writing,Professional Skills,2,
+W014,Data Cleaning Basics,Digital Skills,2,Closed
+W015,Cloud Storage Fundamentals,IT Skills,3,Open
+W016,Presentation Skills,Professional Skills,0,Open
+W017,Digital Marketing Basics,Digital Skills,4,Open,ExtraField
+W018,Workplace Communication,Professional Skills,3,Open
